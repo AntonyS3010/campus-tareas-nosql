@@ -53,6 +53,10 @@ El servidor local permite abrir `/chatbot/`. Las pruebas del intérprete revisan
 
 GitHub Actions ejecuta las comprobaciones antes de empaquetar `public/` y publicar en GitHub Pages. El despliegue se activa con los cambios en `main`, por lo que la página del chatbot se distribuye con el mismo flujo automatizado del proyecto.
 
+## Video de construcción y despliegue
+
+[Ver la demostración pública en YouTube (3 min 40 s)](https://www.youtube.com/watch?v=uQzfITCcFD8). El recorrido muestra el proyecto, la interpretación de mensajes, las operaciones en Firestore y el despliegue automático.
+
 ## Aplicación y código
 
 - [Probar Campus Conversa](https://antonys3010.github.io/campus-tareas-nosql/chatbot/)

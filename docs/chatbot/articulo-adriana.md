@@ -49,6 +49,10 @@ Las pruebas del intérprete incluyen consultas con tildes, filtros por curso y e
 
 El prototipo tiene límites claros: no ofrece lenguaje libre, operaciones masivas ni recuperación de una cuenta anónima. Si se eliminan los datos del navegador, se puede perder el acceso a las tareas. Para ampliar el lenguaje con un LLM habría que mantener la validación de acciones, el aislamiento por usuario y las confirmaciones, en lugar de conceder al modelo acceso irrestricto a la base de datos.
 
+## Video de construcción y despliegue
+
+[Ver la demostración pública en YouTube (3 min 40 s)](https://www.youtube.com/watch?v=uQzfITCcFD8). Incluye consultas, creación, edición, eliminación con confirmación y persistencia de las tareas.
+
 ## Enlaces
 
 - [Aplicación pública](https://antonys3010.github.io/campus-tareas-nosql/chatbot/)
