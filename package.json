@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {"check": "node --check public/app.js && node --check public/model.js", "test": "node --test"}
+  "scripts": {
+    "check": "node --check public/app.js && node --check public/model.js && node --check public/chatbot/app.js && node --check public/chatbot/interpreter.js",
+    "test": "node --test"
+  }
 }
