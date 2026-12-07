@@ -1,0 +1,22 @@
+CAMPUS CONVERSA - CHATBOT CON FIRESTORE
+
+Antony Piero Solorzano Zegarra
+Adriana Rafaela Laos Gonzáles
+
+Artículo de Antony
+https://dev.to/antonys3010/campus-conversa-un-chatbot-para-consultar-y-cambiar-tareas-en-firestore-1o8l
+
+Artículo de Adriana
+https://dev.to/antonys3010/del-mensaje-al-documento-decisiones-para-un-chatbot-conectado-a-firestore-1m50
+
+Aplicación
+https://antonys3010.github.io/campus-tareas-nosql/chatbot/
+
+Repositorio
+https://github.com/AntonyS3010/campus-tareas-nosql
+
+Despliegue automático
+https://github.com/AntonyS3010/campus-tareas-nosql/actions/runs/47741822477
+
+Video: preparado (3 min 40 s); pendiente de publicación en YouTube.
+Telegram: pendiente de indicar el grupo.
